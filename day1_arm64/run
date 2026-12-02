@@ -1,0 +1,5 @@
+#!/usr/bin/sh
+
+OUTDIR="out"
+
+as -g day01.s -o $OUTDIR/day01.o && ld $OUTDIR/day01.o -o $OUTDIR/day01 && $OUTDIR/day01 < input
