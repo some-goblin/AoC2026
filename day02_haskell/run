@@ -1,0 +1,4 @@
+#!/usr/bin/sh
+
+mkdir -p out
+ghc -O2 -Wall -outputdir out -o out/day02 Main.hs && out/day02 < input
